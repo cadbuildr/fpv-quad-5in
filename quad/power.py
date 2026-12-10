@@ -1,7 +1,7 @@
 """The LiPo on its pad, held by two straps."""
 
 from cadbuildr.electronics.fpv import LipoPack, lipo_spec
-from cadbuildr.robotics import BatteryPad, BatteryStrap
+from cadbuildr.robotics.drones import BatteryPad, BatteryStrap
 
 from .electronics import battery_lead_back
 from .parts import PAD_T, PARTS

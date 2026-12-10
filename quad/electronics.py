@@ -10,7 +10,7 @@ from cadbuildr.electronics.fpv import (
     RxAntennaTube,
     VideoTransmitter,
 )
-from cadbuildr.robotics import AntennaMount
+from cadbuildr.robotics.drones import AntennaMount
 from cadbuildr.stdlib.fasteners.screws_and_bolts.din912_part import DIN912Screw
 
 from .parts import BATTERY_X, PAD_T, PARTS
