@@ -1,0 +1,19 @@
+[project]
+name = "fpv-quad-5in"
+version = "0.1.0"
+description = "A complete 5-inch FPV quad from real parts, as parametric CADbuildr code."
+requires-python = ">=3.10"
+dependencies = [
+    "cadbuildr-foundation>=0.4.0,<0.5.0",
+    "cadbuildr-stdlib>=0.5.0",
+    "cadbuildr-electronics>=0.3.0",
+    "cadbuildr-fluids>=0.1.0",
+    "cadbuildr-robotics>=0.1.0",
+]
+
+[tool.cadbuildr.dependencies]
+cadbuildr-foundation = ">=0.4.0,<0.5.0"
+cadbuildr-stdlib = ">=0.5.0"
+cadbuildr-electronics = ">=0.3.0"
+cadbuildr-fluids = ">=0.1.0"
+cadbuildr-robotics = ">=0.1.0"
