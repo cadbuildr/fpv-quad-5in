@@ -37,20 +37,40 @@ pip install -e .
 python main.py
 ```
 
-`main.py` is one line of model code:
+Change `UPTO` in `main.py` to stop after any build step: `frame`, `motors`,
+`props`, `stack`, `radios`, `battery`.
 
-```python
-show(FPVQuad("5in", upto="battery"))
-```
+## How it's built
 
-Change `upto` to stop after any build step: `frame`, `motors`, `props`,
-`stack`, `radios`, `battery`.
+The assembly lives in this repo. The libraries supply the parts, and this
+project decides where each one goes and how they fit together.
+
+- `main.py` builds the quad step by step: frame, motors, props, stack,
+  radios, battery.
+- `quad/parts.py` is the parts list: one real SKU per slot, plus the prop
+  hub size, camera tilt and how far forward the battery sits.
+- `quad/propulsion.py` puts a motor on each arm, sizes the motor leads to
+  reach the frame body, and fits the props with CW / CCW on diagonal pairs.
+- `quad/electronics.py` mounts the flight stack and sizes its XT60 pigtail so
+  the plug meets the battery's XT60. It also picks the shortest stock M3
+  screw that clamps the stack, and fits the camera, VTX, antenna and receiver.
+- `quad/power.py` puts the battery pad, the LiPo and the two straps on the
+  top plate.
+
+Library blocks it uses:
+
+| Block | Library |
+|---|---|
+| `add_frame` (TBS Source One V5 kit), `BrushlessMotor`, `brushless_spec`, `BatteryPad`, `BatteryStrap`, `AntennaMount` | `cadbuildr-robotics` |
+| `FlightStack`, `MicroCamera`, `VideoTransmitter`, `LollipopAntenna`, `Receiver`, `RxAntennaTube`, `LipoPack` | `cadbuildr-electronics` (`cadbuildr.electronics.fpv`) |
+| `Propeller.from_sku` | `cadbuildr-fluids` |
+| `DIN912Screw` (stack screws) | `cadbuildr-stdlib` |
 
 ## Built with
 
-[`cadbuildr-robotics`](https://pypi.org/project/cadbuildr-robotics/) (frame, motors, quad assembly),
+[`cadbuildr-robotics`](https://pypi.org/project/cadbuildr-robotics/) (frame kit, motors),
 [`cadbuildr-electronics`](https://pypi.org/project/cadbuildr-electronics/) (flight stack, camera, VTX, receiver, LiPo),
-[`cadbuildr-fluids`](https://pypi.org/project/cadbuildr-fluids/) (props) and
+[`cadbuildr-fluids`](https://pypi.org/project/cadbuildr-fluids/) (props), [`cadbuildr-stdlib`](https://pypi.org/project/cadbuildr-stdlib/) (screws) and
 [`cadbuildr-foundation`](https://pypi.org/project/cadbuildr-foundation/).
 
 MIT licensed.

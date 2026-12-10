@@ -11,14 +11,52 @@ Every part mimics a real SKU at its published dimensions:
 - Receiver: RadioMaster RP1 ELRS with its T antenna
 - Battery: Tattu R-Line V3 6S 1300 mAh LiPo on a pad with two straps, XT60
 
-Change ``upto`` to stop after any build step: frame, motors, props, stack,
+The parts come from the CADbuildr libraries; this file and the ``quad/``
+package put them together. The SKUs are in ``quad/parts.py``.
+
+Change ``UPTO`` to stop after any build step: frame, motors, props, stack,
 radios, battery.
 
 Run it with Play in CADbuildr Prototype, or ``python main.py``.
 """
 
-from cadbuildr.foundation import show
-from cadbuildr.robotics import FPVQuad
+from cadbuildr.foundation import Assembly, show
+from cadbuildr.robotics import add_frame
 
-quad = FPVQuad("5in", upto="battery")
-show(quad)
+from quad import (
+    BATTERY_X,
+    CAMERA_TILT,
+    PARTS,
+    STEPS,
+    add_battery,
+    add_motors,
+    add_props,
+    add_radios,
+    add_stack,
+)
+
+UPTO = "battery"
+
+
+def reached(step):
+    return STEPS.index(step) <= STEPS.index(UPTO)
+
+
+drone = Assembly()
+
+# Frame kit: plates, arms, standoffs, camera plates and screws. The top
+# plate's battery pad position follows the pack.
+frame = add_frame(drone, PARTS["frame"], CAMERA_TILT, pad_x=BATTERY_X)
+
+if reached("motors"):
+    motors = add_motors(drone, frame, with_props=reached("props"))
+if reached("props"):
+    props = add_props(drone, motors)
+if reached("stack"):
+    stack = add_stack(drone, frame)
+if reached("radios"):
+    radios = add_radios(drone, frame)
+if reached("battery"):
+    battery = add_battery(drone, frame)
+
+show(drone)
