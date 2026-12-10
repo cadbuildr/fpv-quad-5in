@@ -5,19 +5,13 @@ description = "A complete 5-inch FPV quad from real parts, as parametric CADbuil
 requires-python = ">=3.10"
 dependencies = [
     "cadbuildr-foundation>=0.4.0,<0.5.0",
-    "cadbuildr-stdlib>=0.5.0",
-    "cadbuildr-electronics>=0.3.0",
-    "cadbuildr-fluids>=0.1.0",
-    "cadbuildr-robotics>=0.1.0",
+    # Not on PyPI yet: pinned to their release tags (docs: library stages).
+    "cadbuildr-stdlib @ git+https://github.com/cadbuildr/stdlib@v0.6.1",
+    "cadbuildr-electronics @ git+https://github.com/cadbuildr/electronics@v0.3.0",
+    "cadbuildr-robotics @ git+https://git.cadbuildr.com/cadbuildr/robotics.git@v0.1.0",
+    "cadbuildr-fluids @ git+https://git.cadbuildr.com/cadbuildr/fluids.git@v0.1.0",
 ]
 
 [tool.setuptools]
 py-modules = ["main"]
 packages = ["quad"]
-
-[tool.cadbuildr.dependencies]
-cadbuildr-foundation = ">=0.4.0,<0.5.0"
-cadbuildr-stdlib = ">=0.5.0"
-cadbuildr-electronics = ">=0.3.0"
-cadbuildr-fluids = ">=0.1.0"
-cadbuildr-robotics = ">=0.1.0"
