@@ -1,0 +1,8 @@
+id,statement,rationale,parent,method,category
+FPV-001,"The quad shall be a flyable 5-inch freestyle quad built only from parts sold today, on a 6S battery.",Top-level need: a reference build a pilot could order and assemble.,,inspection,functional
+FPV-002,The propeller diameter shall not exceed the frame's rated maximum of 5.2 inch.,Bigger props hit the arms or the camera plates.,FPV-001,test,constraint
+FPV-003,Adjacent propeller tips shall clear each other by at least 20 mm.,Tips that come closer interact in the wake and can strike after an arm flexes in a crash.,FPV-001,test,safety
+FPV-004,"The propellers shall alternate CCW, CW, CCW, CW around the frame.",Opposite rotation cancels the yaw torque; the flight controller's motor order expects it.,FPV-001,test,functional
+FPV-005,The camera shall be tilted up between 20 and 35 degrees.,Freestyle cruise attitude: the horizon sits mid-frame at speed.,FPV-001,test,functional
+FPV-006,The flight stack shall use a mounting pattern the frame provides.,The stack bolts straight to the frame through its grommets.,FPV-001,test,interface
+FPV-007,The battery shall sit ahead of the frame centre by 0 to 10 mm.,Balances the VTX and antenna at the back so the centre of mass stays on the thrust centre.,FPV-001,test,constraint

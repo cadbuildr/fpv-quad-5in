@@ -15,3 +15,13 @@ dependencies = [
 [tool.setuptools]
 py-modules = ["main"]
 packages = ["quad"]
+
+[tool.cadbuildr.project]
+template = "hardware-project"
+
+# site/ plus the models built by `cadbuildr artifact build` live on the
+# gh-pages branch; the CADbuildr site host publishes it at
+# https://cadbuildr--fpv-quad-5in.cadbuildr.io (see site/README.md).
+[tool.cadbuildr.project.site]
+dir = "."
+branch = "gh-pages"
