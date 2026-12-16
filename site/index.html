@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5-inch FPV quad</title>
+<meta name="description" content="A complete, flyable 5-inch freestyle quad, built from real parts as parametric CADbuildr code. Every part mimics a real product at its published dimensions, and everything is placed by connecting anchors, not typed-in coordinates.">
+<style>
+  :root { color-scheme: light dark; --text: #1a1a1a; --soft: #5c5c5c; --line: #d9d9d9; --page: #ffffff; --panel: #f5f5f5; }
+  @media (prefers-color-scheme: dark) { :root { --text: #ececec; --soft: #a6a6a6; --line: #3a3a3a; --page: #141414; --panel: #1e1e1e; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--page); color: var(--text); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 72px; }
+  h1 { font-size: 2.2rem; line-height: 1.15; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 44px 0 10px; }
+  p { margin: 0 0 14px; }
+  .lead { color: var(--soft); font-size: 1.1rem; margin-bottom: 28px; }
+  figure { margin: 0 0 8px; }
+  img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 10px; }
+  figcaption { color: var(--soft); font-size: 0.9rem; margin-top: 8px; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--soft); font-weight: 600; }
+  td.n { white-space: nowrap; font-variant-numeric: tabular-nums; }
+  pre { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; overflow-x: auto; font: 0.9rem/1.5 ui-monospace, Menlo, Consolas, monospace; }
+  code { font: 0.9em ui-monospace, Menlo, Consolas, monospace; }
+  a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  .frames { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 18px 0 8px; }
+  .frames figure { margin: 0; }
+  .models { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 18px 0 8px; }
+  .models figure { margin: 0; }
+  .models figcaption a { margin-right: 10px; }
+  @media (max-width: 520px) { .frames, .models { grid-template-columns: minmax(0, 1fr); } }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--soft); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>5-inch FPV quad</h1>
+  <p class="lead">A complete, flyable 5-inch freestyle quad, built from real parts as parametric CADbuildr code. Every part mimics a real product at its published dimensions, and everything is placed by connecting anchors, not typed-in coordinates.</p>
+
+  <figure>
+    <img src="images/iso.png" alt="The complete quad from above at an angle: carbon frame, four motors with green tri-blade props, the camera between the side plates and the LiPo strapped on top.">
+    <figcaption>The complete quad in CADbuildr Prototype.</figcaption>
+  </figure>
+
+  <h2>What's in it</h2>
+  <ul>
+    <li><strong>Frame:</strong> TBS Source One V5, 226 mm wheelbase, 6 mm carbon arms.</li>
+    <li><strong>Propulsion:</strong> four T-Motor F60 Pro V 2207 motors with HQ 5x4.3x3 V1S tri-blades, alternating CW / CCW.</li>
+    <li><strong>Flight stack:</strong> SpeedyBee F405 V4 flight controller and BLS 55A 4-in-1 ESC on 30.5 mm grommets.</li>
+    <li><strong>Video and radio:</strong> Caddx Ratel 2 camera at 25° uptilt, TBS Unify Pro32 HV VTX with a Foxeer Lollipop 4 Plus antenna, RadioMaster RP1 ELRS receiver.</li>
+    <li><strong>Power:</strong> a Tattu R-Line V3 6S 1300 mAh LiPo on a pad with two straps, XT60.</li>
+    <li><strong>Checks:</strong> prop size against the frame's limit, tip clearance, rotation order, camera tilt and battery position back the project's requirements.</li>
+  </ul>
+  <figure>
+    <img src="images/top.png" alt="The quad from directly above." loading="lazy">
+    <figcaption>Top</figcaption>
+  </figure>
+  <figure>
+    <img src="images/front.png" alt="The quad from the front, camera tilted up." loading="lazy">
+    <figcaption>Front</figcaption>
+  </figure>
+  <figure>
+    <img src="images/detail.png" alt="Close-up of the flight stack between the plates." loading="lazy">
+    <figcaption>The flight stack</figcaption>
+  </figure>
+
+  <h2>Models</h2>
+  <p>Each view below is built from the code at the published commit by <code>cadbuildr artifact build</code>, meshed with the IronStream kernel. Download the GLB or the STEP files to open it in another tool.</p>
+  <div class="models" id="models"><p>Loading the built models…</p></div>
+  <p id="models-meta" style="color:var(--soft);font-size:0.9rem"></p>
+
+  <h2>Open it</h2>
+  <p>See it on the CADbuildr Hub, with its 3D views, requirements and bill of materials: <a href="https://hub.cadbuildr.com/projects/cadbuildr/fpv-quad-5in">hub.cadbuildr.com/projects/cadbuildr/fpv-quad-5in</a>.</p>
+  <p>To change it, clone the repository, open the folder in <a href="https://cadbuildr.com/downloads">CADbuildr Prototype</a> and press Play on <code>main.py</code>.</p>
+<pre>git clone https://github.com/cadbuildr/fpv-quad-5in</pre>
+
+  <footer>
+    MIT licence. Source: <a href="https://github.com/cadbuildr/fpv-quad-5in">github.com/cadbuildr/fpv-quad-5in</a>. This page is the project's own site: <code>site/</code> plus the models, built by <code>.github/workflows/site.yml</code>.
+  </footer>
+</main>
+<script>
+  // The models list comes from cadbuildr/manifest.json (manifest v1),
+  // written by `cadbuildr artifact build` in .github/workflows/site.yml.
+  (async () => {
+    const box = document.getElementById("models");
+    try {
+      const res = await fetch("cadbuildr/manifest.json", { cache: "no-cache" });
+      if (!res.ok) throw new Error(res.status);
+      const m = await res.json();
+      box.replaceChildren(...m.entries.map((e) => {
+        const fig = document.createElement("figure");
+        const a = e.artifacts || {};
+        const url = (x) => new URL(x.url, res.url).href;
+        if (a.thumbnail) {
+          const img = document.createElement("img");
+          img.src = url(a.thumbnail); img.alt = e.title + ", built from " + e.source;
+          img.width = a.thumbnail.width || 800; img.height = a.thumbnail.height || 600; img.loading = "lazy";
+          fig.append(img);
+        }
+        const cap = document.createElement("figcaption");
+        const name = document.createElement("strong"); name.textContent = e.title;
+        cap.append(name, document.createElement("br"));
+        for (const [key, label] of [["glb", "GLB"], ["step", "STEP"]]) {
+          if (!a[key]) continue;
+          const link = document.createElement("a"); link.href = url(a[key]); link.textContent = label; link.download = "";
+          cap.append(link);
+        }
+        const src = document.createElement("code"); src.textContent = e.source; cap.append(src);
+        fig.append(cap);
+        return fig;
+      }));
+      const k = m.entries[0] || {};
+      document.getElementById("models-meta").textContent =
+        `Built ${m.builtAt.slice(0, 10)} from commit ${String(m.commit || "").slice(0, 7)}, foundation ${m.foundation}, kernel ${k.kernel} ${k.kernelVersion}.`;
+    } catch (err) {
+      box.innerHTML = "<p>The built models are not available on this copy of the page.</p>";
+    }
+  })();
+</script>
+</body>
+</html>

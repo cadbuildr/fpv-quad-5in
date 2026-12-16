@@ -1,0 +1,22 @@
+# How this project's Hub page is set up (docs: project templates).
+# The template is picked in pyproject.toml: hardware-project, which adds the
+# Requirements and BOM views (requirements/requirements.csv, bom/bom.csv).
+
+# The 3D views, whole quad first. Each file builds the model and calls show().
+models:
+  quad: { title: Quad, file: views/quad.py, description: "Complete, with battery and props" }
+  frame-kit: { title: Frame kit, file: views/frame_kit.py, description: "TBS Source One V5: plates, arms, camera plates, standoffs" }
+
+tables:
+  bom:
+    column_labels:
+      make: Make
+      standard: Standard
+
+guidance: |
+  quad/parts.py names the real product behind every slot (frame, motor,
+  prop, stack, camera, VTX, antenna, receiver, battery); swap a SKU there.
+  main.py assembles the quad in build steps (UPTO stops after any step).
+  The parts themselves come from cadbuildr.robotics, .fluids, .electronics
+  and .stdlib: change those libraries, not copies here.
+  After a design change run `python bom/make_bom.py` and commit bom/bom.csv.
