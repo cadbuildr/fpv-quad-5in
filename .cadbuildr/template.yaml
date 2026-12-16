@@ -5,7 +5,7 @@
 # The 3D views, whole quad first. Each file builds the model and calls show().
 models:
   quad: { title: Quad, file: views/quad.py, description: "Complete, with battery and props" }
-  frame-kit: { title: Frame kit, file: views/frame_kit.py, description: "TBS Source One V5: plates, arms, camera plates, standoffs" }
+  frame_kit: { title: Frame kit, file: views/frame_kit.py, description: "TBS Source One V5: plates, arms, camera plates, standoffs" }
 
 tables:
   bom:
