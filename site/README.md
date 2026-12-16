@@ -12,7 +12,8 @@ Forgejo libraries that a GitHub runner cannot install
 ```bash
 uv tool install "cadbuildr-cli[mcp]==0.3.1" && cadbuildr mcp --install-browser
 rm -rf build/site && cp -R site build/site && cp -R images build/site/
-cadbuildr artifact build views/quad.py views/frame_kit.py -o build/site/cadbuildr --python .venv/bin/python
+cadbuildr artifact build views/quad.py views/frame_kit.py --no-step -o build/site/cadbuildr --python .venv/bin/python
 ```
 
-then push `build/site` to the `gh-pages` branch and republish the site.
+`--no-step`: the quad's STEP is 20 MB and the site host takes files up to
+10 MB (cadbuildr/monorepo#2272). Then push `build/site` to the `gh-pages` branch and republish the site.
