@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "project": "cadbuildr/fpv-quad-5in",
+  "commit": "93a3eee882deca83cb3ea46311e28512fb5deb51",
+  "builtAt": "2026-12-16T06:09:13Z",
+  "foundation": "0.4.1",
+  "renderer": "d41db9e1cc78",
+  "default": "quad",
+  "entries": [
+    {
+      "id": "quad",
+      "title": "Quad",
+      "source": "views/quad.py",
+      "params": {},
+      "kernel": "ironstream",
+      "kernelVersion": "0.1.0",
+      "meshCacheKey": "v2:64f85bf833d157c0c8c00273d257ce25b43d925503942410f9aef5cc9aab5e89",
+      "parts": 154,
+      "triangles": 195842,
+      "artifacts": {
+        "mesh": {
+          "url": "quad/mesh.json",
+          "format": "kernel-json",
+          "bytes": 6957041,
+          "sha256": "fff394e92ab16a2efea6c241c91df3a65cef2d01bb65495e7408c13cc58f7fcd"
+        },
+        "glb": {
+          "url": "quad/model.glb",
+          "bytes": 4281556,
+          "sha256": "823f682a4c6cc93bd63810a7b3be64afcdbfd256857e2377c3de8b0197f577c0"
+        },
+        "dag": {
+          "url": "quad/dag.json",
+          "bytes": 1780232,
+          "sha256": "e5553a78de3a01dc5f287ca0057d1d13f7d2c450a0dd7a6b1e0519178755825b"
+        },
+        "thumbnail": {
+          "url": "quad/thumbnail.png",
+          "width": 800,
+          "height": 600,
+          "bytes": 71595,
+          "sha256": "974b116a80a8dd58f2c67931ef874817dbdd5e71f6287f91ffc51d42e0a3c98e"
+        }
+      }
+    },
+    {
+      "id": "frame_kit",
+      "title": "Frame kit",
+      "source": "views/frame_kit.py",
+      "params": {},
+      "kernel": "ironstream",
+      "kernelVersion": "0.1.0",
+      "meshCacheKey": "v2:0812ff425e0480370923f222ae4fca2932c822e4def91648fd5abbdcee62c019",
+      "parts": 33,
+      "triangles": 36284,
+      "artifacts": {
+        "mesh": {
+          "url": "frame_kit/mesh.json",
+          "format": "kernel-json",
+          "bytes": 1367939,
+          "sha256": "9de50b7dad7b7a59bcadb78d0cdcb83503e87a369a01ff6dc18e0a2de044ba58"
+        },
+        "glb": {
+          "url": "frame_kit/model.glb",
+          "bytes": 899640,
+          "sha256": "902b926fdaf69e66df674091d4a0a43632d334d3cd4c5ae6a98a1e96286f9f2e"
+        },
+        "dag": {
+          "url": "frame_kit/dag.json",
+          "bytes": 520649,
+          "sha256": "94c63897f688d05cea807bfb47d4438b175b8653b6f9fe907ab7fdca58a3cba6"
+        },
+        "thumbnail": {
+          "url": "frame_kit/thumbnail.png",
+          "width": 800,
+          "height": 600,
+          "bytes": 49483,
+          "sha256": "e46f2814a97a10456c7b5dfbf6fa959a52e82e0a652fc0e08fe6cb8b88008105"
+        }
+      }
+    }
+  ]
+}
