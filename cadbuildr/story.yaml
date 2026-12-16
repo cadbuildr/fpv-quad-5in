@@ -5,16 +5,18 @@ title: 5-inch FPV quad
 beats:
   - orbit: { turns: 0.5, from: iso }
     title: A 5-inch freestyle quad
+    caption: "A freestyle quad from real parts: every slot names a SKU you can buy."
   - focus: { parts: [frame_arm*, frame_plate*, round_standoff*], from: top, zoom: 1.1 }
     title: The frame
-    caption: A TBS Source One V5 frame: four 6 mm carbon arms between plates, on standoffs.
+    caption: "A TBS Source One V5 frame: four 6 mm carbon arms between plates, on standoffs."
   - focus: { parts: [motor_*, propeller*, prop_washer*, nylon_insert_nut*], from: iso, zoom: 1.2 }
     title: Motors and props
+    caption: "Four T-Motor F60 Pro V 2207 motors with HQ 5-inch tri-blade props, alternating CW and CCW."
   - focus: { parts: [stack_board_layer*, grommet*, vtx_*, receiver_body, low_esr_capacitor], from: iso, zoom: 1.6 }
     title: The electronics stack
     caption: The flight-controller stack on soft grommets, with the video transmitter and the receiver.
-  - focus: { parts: [camera_*], from: front, zoom: 1.8 }
-    title: The camera
   - focus: { parts: [lipo_*, battery_strap*, battery_pad], from: iso-back, zoom: 1.3 }
     title: The battery
+    caption: "The 6S pack sits on a pad under two straps, slid forward to balance the quad."
   - explode: { from: iso, distance: 1.2 }
+    caption: "Frame, motors, props, stack, radios and battery, lifted apart."
