@@ -9,7 +9,7 @@ dependencies = [
     "cadbuildr-stdlib @ git+https://github.com/cadbuildr/stdlib@v0.6.1",
     "cadbuildr-electronics @ git+https://github.com/cadbuildr/electronics@v0.3.0",
     "cadbuildr-robotics @ git+https://git.cadbuildr.com/cadbuildr/robotics.git@v0.1.0",
-    "cadbuildr-fluids @ git+https://git.cadbuildr.com/cadbuildr/fluids.git@v0.1.0",
+    "cadbuildr-fluids @ git+https://git.cadbuildr.com/cadbuildr/fluids.git@v0.2.2",
 ]
 
 [tool.setuptools]

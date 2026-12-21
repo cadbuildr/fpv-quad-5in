@@ -48,7 +48,11 @@ project decides where each one goes and how they fit together.
 - `main.py` builds the quad step by step: frame, motors, props, stack,
   radios, battery.
 - `quad/parts.py` is the parts list: one real SKU per slot, plus the prop
-  hub size, camera tilt and how far forward the battery sits.
+  hub size. The quad is the `5in-freestyle` member of the FPV frame family
+  in `cadbuildr.fluids.drones.FRAME_PRESETS`: wheelbase, prop, stack hole
+  square, camera tilt and battery offset come from that preset, and
+  `tests/test_family.py` runs the family's clearance, weight and
+  thrust-to-weight checks on it.
 - `quad/propulsion.py` puts a motor on each arm, sizes the motor leads to
   reach the frame body, and fits the props with CW / CCW on diagonal pairs.
 - `quad/electronics.py` mounts the flight stack and sizes its XT60 pigtail so
@@ -63,7 +67,7 @@ Library blocks it uses:
 |---|---|
 | `add_frame` (TBS Source One V5 kit), `BrushlessMotor`, `brushless_spec`, `BatteryPad`, `BatteryStrap`, `AntennaMount` | `cadbuildr-robotics` |
 | `FlightStack`, `MicroCamera`, `VideoTransmitter`, `LollipopAntenna`, `Receiver`, `RxAntennaTube`, `LipoPack` | `cadbuildr-electronics` (`cadbuildr.electronics.fpv`) |
-| `Propeller.from_sku` | `cadbuildr-fluids` |
+| `Propeller.from_sku`, `FRAME_PRESETS` / `Multirotor` (family preset and checks) | `cadbuildr-fluids` |
 | `DIN912Screw` (stack screws) | `cadbuildr-stdlib` |
 
 ## Built with
