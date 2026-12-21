@@ -2,6 +2,7 @@
 version: 1
 entry: quad
 title: 5-inch FPV quad
+formats: [hero, square]
 beats:
   - orbit: { turns: 0.5, from: iso }
     title: A 5-inch freestyle quad
