@@ -5,12 +5,22 @@ description = "A complete 5-inch FPV quad from real parts, as parametric CADbuil
 requires-python = ">=3.10"
 dependencies = [
     "cadbuildr-foundation>=0.4.0,<0.5.0",
-    # Not on PyPI yet: pinned to their release tags (docs: library stages).
+    # Not on PyPI yet: pinned to their releases. The last two come from the
+    # CADbuildr package index (see [tool.uv.sources] and the README).
     "cadbuildr-stdlib @ git+https://github.com/cadbuildr/stdlib@v0.6.1",
     "cadbuildr-electronics @ git+https://github.com/cadbuildr/electronics@v0.3.0",
-    "cadbuildr-robotics @ git+https://git.cadbuildr.com/cadbuildr/robotics.git@v0.1.0",
-    "cadbuildr-fluids @ git+https://git.cadbuildr.com/cadbuildr/fluids.git@v0.1.0",
+    "cadbuildr-robotics==0.1.0",
+    "cadbuildr-fluids==0.1.0",
 ]
+
+[[tool.uv.index]]
+name = "cadbuildr-hub"
+url = "https://hub.cadbuildr.com/pypi/cadbuildr/simple/"
+explicit = true
+
+[tool.uv.sources]
+cadbuildr-robotics = { index = "cadbuildr-hub" }
+cadbuildr-fluids = { index = "cadbuildr-hub" }
 
 [tool.setuptools]
 py-modules = ["main"]

@@ -4,10 +4,8 @@
 Models section reads `cadbuildr/manifest.json`, which `cadbuildr artifact
 build` (cadbuildr-cli 0.3.1, IronStream kernel) writes from the views.
 
-There is no CI build yet: cadbuildr-robotics and cadbuildr-fluids are private
-Forgejo libraries that a GitHub runner cannot install
-(cadbuildr/monorepo#2277). Until then, rebuild from a checkout where
-`pip install -e .` works:
+There is no CI build yet. Rebuild from a checkout with the project installed in
+`.venv` (install line in the [main README](../README.md#run-it)):
 
 ```bash
 uv tool install "cadbuildr-cli[mcp]==0.3.1" && cadbuildr mcp --install-browser

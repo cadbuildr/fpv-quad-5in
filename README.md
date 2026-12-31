@@ -33,9 +33,13 @@ and everything is placed by connecting anchors, not by typed-in coordinates.
 Open the project in CADbuildr Prototype and press Play, or locally:
 
 ```bash
-pip install -e .
+pip install -e . --extra-index-url https://hub.cadbuildr.com/pypi/cadbuildr/simple/
 python main.py
 ```
+
+Two of the libraries are not on PyPI yet, so `pip` needs the address of the
+CADbuildr package index. No account is needed. With `uv pip install -e .` you
+can leave it out: `pyproject.toml` already names the index.
 
 Change `UPTO` in `main.py` to stop after any build step: `frame`, `motors`,
 `props`, `stack`, `radios`, `battery`.
